@@ -1,0 +1,7 @@
+.env
+credentials*
+*.key
+__pycache__/
+*.pyc
+config/secrets.json
+venv/
